@@ -49,6 +49,10 @@ profile NetworkManager /usr/bin/NetworkManager {
 
   # Needed for nmtui to work for systemd-homed users
   owner /{,var/}run/systemd/userdb/ r,
+ 
+  # Allow access to user session info, needed for auto connection on boot and resume
+  owner /run/systemd/users/ r,
+  owner /run/systemd/users/* r,
 
   # Devices (e.g. network adapters)
   owner /dev/rfkill rw,
