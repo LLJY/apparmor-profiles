@@ -10,6 +10,7 @@ profile bluetoothd /usr/lib/bluetooth/bluetoothd {
   include if exists <local/bluetoothd>
 
   include <abstractions/base>
+  include <abstractions/dbus-system>
   network unix stream,
   network unix dgram,
 
